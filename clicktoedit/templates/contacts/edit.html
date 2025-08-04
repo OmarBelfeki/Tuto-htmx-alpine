@@ -1,0 +1,16 @@
+<form hx-post="/contact/1/update" hx-target="this" hx-swap="outerHTML">
+  <div>
+    <label>First Name</label>
+    <input type="text" name="firstName" value="{{ contact.firstName }}">
+  </div>
+  <div>
+    <label>Last Name</label>
+    <input type="text" name="lastName" value="{{ contact.lastName }}">
+  </div>
+  <div>
+    <label>Email Address</label>
+    <input type="email" name="email" value="{{ contact.email }}">
+  </div>
+  <button type="submit">Submit</button>
+  <button hx-get="/contact/1">Cancel</button>
+</form>
